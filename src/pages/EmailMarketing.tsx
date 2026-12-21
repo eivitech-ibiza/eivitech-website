@@ -414,18 +414,6 @@ function EmailMarketingShell() {
         </div>
       </div>
 
-      <div className="mt-6 rounded-sm border border-primary/20 bg-primary/5 p-4 text-sm text-muted-foreground">
-        <div className="font-medium text-foreground">{tr("Fase 1 gratuita y segura", "Fase 1 gratuita e sicura", "Free and safe Phase 1", "Gratis en veilige fase 1")}</div>
-        <p className="mt-1">
-          {tr(
-            "La base de datos, la importación CSV y los borradores están activos. El envío masivo permanece desactivado hasta integrar baja, sincronización Resend y confirmación final.",
-            "Database, importazione CSV e bozze sono attive. L’invio massivo resta disattivato finché non integriamo disiscrizione, sincronizzazione Resend e conferma finale.",
-            "Database, CSV import and drafts are active. Bulk sending stays disabled until unsubscribe, Resend sync and final confirmation are integrated.",
-            "Database, CSV-import en concepten zijn actief. Bulkverzending blijft uitgeschakeld totdat uitschrijving, Resend-synchronisatie en definitieve bevestiging zijn geïntegreerd.",
-          )}
-        </p>
-      </div>
-
       {error && <div className="mt-5 rounded-sm border border-destructive/30 bg-destructive/10 p-4 text-sm text-destructive">{error}</div>}
       {notice && <div className="mt-5 rounded-sm border border-secondary/30 bg-secondary/10 p-4 text-sm text-foreground">{notice}</div>}
 
