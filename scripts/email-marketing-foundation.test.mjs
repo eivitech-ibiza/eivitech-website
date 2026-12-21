@@ -64,7 +64,11 @@ test("the CRM exposes the protected email marketing workspace", () => {
   assert.match(app, /path: "\/dashboard\/email-marketing"/);
   assert.match(layout, /to="\/dashboard\/email-marketing"/);
   assert.match(page, /parseMarketingContactsCsv/);
-  assert.match(page, /Bulk sending stays disabled/);
+  assert.doesNotMatch(page, /Bulk sending stays disabled|El envío masivo permanece desactivado|L’invio massivo resta disattivato|Bulkverzending blijft uitgeschakeld/);
+  assert.match(page, /<CampaignWorkspace\b/);
+  const workspace = read("src/components/marketing/CampaignWorkspace.tsx");
+  assert.match(workspace, /bulkSendEnabled/);
+  assert.match(workspace, /maxRecipients/);
 });
 
 test("CSV import supports Digitalempower and Mailchimp headers and reports rejected rows", () => {
